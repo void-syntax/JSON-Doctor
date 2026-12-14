@@ -38,7 +38,6 @@ Navigate to the project directory:
 cd JSON-Doctor
 ```
 
-No external dependencies are required.
 
 ## 🚀 Usage
 
